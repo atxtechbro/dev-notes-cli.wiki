@@ -6,4 +6,4 @@ The architectural decisions for this project are documented as ADRs in the `/ADR
 
 Current ADRs:
 
-- [ADR 001: VS Code Integration Strategy](ADRs/001-vscode-integration-strategy.md)
+- [ADR 001: VS Code Integration Strategy](https://github.com/atxtechbro/dev-notes-cli/wiki/001-vscode-integration-strategy)
