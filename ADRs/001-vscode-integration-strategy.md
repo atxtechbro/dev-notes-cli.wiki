@@ -2,7 +2,7 @@
 
 ## Status
 
-- **Status:** In Discussion
+- **Status:** Decided
 - **Date:** 2025-01-11
 
 ## Context
