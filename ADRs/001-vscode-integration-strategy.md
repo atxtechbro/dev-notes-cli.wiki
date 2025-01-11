@@ -45,3 +45,36 @@ We have two potential approaches:
 ## Notes
 
 This decision significantly impacts our architecture. We should validate actual user needs before proceeding.
+
+## Decision
+
+- **Date:** 2025-01-11
+- **Chosen Approach:** Pure VS Code Extension (Approach 1)
+
+### Rationale
+
+- Our target users are primarily in VS Code-like environments
+- Direct access to VS Code's rich context APIs is crucial
+- Learning VS Code extension development aligns with our goals
+- CLI can be considered as a future fallback rather than core feature
+
+## Consequences
+
+### Positive
+
+- Deep integration with VS Code capabilities
+- Direct access to editor state and workspace context
+- Simplified architecture (no bridge pattern needed)
+
+### Negative
+
+- Initial CLI functionality will be lost
+- Tied more closely to VS Code ecosystem
+
+## Implementation Notes
+
+Next steps:
+
+1. Convert existing note-taking logic to VS Code extension
+2. Explore VS Code's context APIs
+3. Document VS Code extension development learnings
